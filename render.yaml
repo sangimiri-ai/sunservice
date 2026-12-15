@@ -1,0 +1,6 @@
+services:
+  - type: web
+    name: sunservice
+    runtime: static
+    buildCommand: ""
+    staticPublishPath: .
